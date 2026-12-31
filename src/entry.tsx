@@ -1,6 +1,6 @@
 import { StrictMode, useEffect, useRef } from 'react';
 import { createRoot } from 'react-dom/client';
-import { startCubeDemo } from './cube';
+import { startCubeDemo } from './Cube.tsx';
 
 function App() {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
